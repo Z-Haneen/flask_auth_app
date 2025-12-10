@@ -36,20 +36,17 @@ Sign Up Form:
 
 ## ⚡ كيفية تشغيل المشروع
 1. تثبيت المكتبات المطلوبة:
-```bash
+```
 pip install flask
 إنشاء قاعدة البيانات (مرة واحدة):
 
-bash
-Copy code
+
 python setup.py
 تشغيل التطبيق:
 
-bash
-Copy code
+
 python app.py
 فتح المتصفح على:
 
-arduino
-Copy code
+
 http://127.0.0.1:5000/login
